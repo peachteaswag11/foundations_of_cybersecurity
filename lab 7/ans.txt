@@ -1,0 +1,3 @@
+One major limitation of RSA attacks like the malleability attack is that they only work on plain RSA without padding.
+
+Using padding like OAEP makes each encryption random and tamper-proof, removing the weakness these attacks rely on.

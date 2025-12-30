@@ -1,0 +1,25 @@
+1. How could we perform the exchange of keys in the real world? Do we need a
+secure channel? Why or why not?
+Answer:
+
+We can perform Diffie-Hellman key exchange over a public or insecure communication
+channel like the internet. Thats because DHKE is designed in such a way where the actual 
+secret key is never transmitted directly. Instead, both parties share their public keys and use 
+their own private keys to independently compute the shared secret. No need for a secure channel for 
+the key exchange. But if you want to avoid man in the middle attacks, you may need stuff like digital 
+signatures or certificates. 
+
+
+2. What is an advantage and a disadvantage of DHKE?
+Answer: 
+
+Advantage:
+- DHKE allows 2 parties to establish a shared secret over an insecure channel (like internet) 
+without prior communication. It enables secure symmetric encryption without the need to exchange the 
+key beforehand.
+
+Disadvantage:
+- DHKE is vulnerable to man in middle attacks if the exchanged public keys are not authenticated. An 
+attacker can just intercept the communication and establish separate keys for both parties..tricking them 
+and secretly read/change the message. 
+
